@@ -1,0 +1,4 @@
+./.wwwebjs_cache
+/node_modules
+./.wwwebjs_auth
+./recruits.csv
